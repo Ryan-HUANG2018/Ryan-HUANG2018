@@ -7,11 +7,11 @@
 
 ## Selected work
 
-- *Non-Newtonian fluid–structure interaction in three-dimensional collapsible tubes: an immersed boundary–lattice Boltzmann method*, Physics of Fluids 38, 063109 (2026)
-- *Self-excited oscillations of three-dimensional collapsible tubes conveying both laminar and turbulent flows*, Physics of Fluids 36, 121920 (2024)
-- *Power synchronisations determine the hovering flight efficiency of passively pitching flapping wings*, Journal of Fluid Mechanics 974, A41 (2023)
-- *Streamline penetration, velocity error and consequences of the feedback immersed boundary method*, Physics of Fluids 34, 097101 (2022)
-- *Transition to chaos in a two-sided collapsible channel*, Journal of Fluid Mechanics 926, A15 (2021)
+- [*Non-Newtonian fluid–structure interaction in three-dimensional collapsible tubes: an immersed boundary–lattice Boltzmann method*](https://doi.org/10.1063/5.0315385), Physics of Fluids 38, 063109 (2026)
+- [*Self-excited oscillations of three-dimensional collapsible tubes conveying both laminar and turbulent flows*](https://pubs.aip.org/aip/pof/article/36/12/121920/3327090/Self-excited-oscillations-of-three-dimensional), Physics of Fluids 36, 121920 (2024)
+- [*Power synchronisations determine the hovering flight efficiency of passively pitching flapping wings*](https://doi.org/10.1017/jfm.2023.821), Journal of Fluid Mechanics 974, A41 (2023)
+- [*Streamline penetration, velocity error and consequences of the feedback immersed boundary method*](https://doi.org/10.1063/5.0101584), Physics of Fluids 34, 097101 (2022)
+- [*Transition to chaos in a two-sided collapsible channel*](https://doi.org/10.1017/jfm.2021.710), Journal of Fluid Mechanics 926, A15 (2021)
 
 Full list on [Google Scholar](https://scholar.google.com/citations?user=RVQMTLsAAAAJ) (361 citations, h-index 11, as of December 2026).
 
